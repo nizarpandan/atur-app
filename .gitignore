@@ -1,0 +1,89 @@
+# .NET
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.so
+*.dylib
+*.runtimeconfig.json
+*.runtimeconfig.dev.json
+*.deps.json
+
+# Visual Studio
+.vs/
+*.sln.iml
+*.user
+*.userprefs
+*.VC.db
+.vscode/launch.json
+.vscode/settings.json
+
+# Rider
+.idea/
+*.sln.iml
+
+# Visual Studio Code
+.vscode/
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+nuget.config
+packages/
+.nuget/
+
+# Local environment files
+.env
+.env.local
+appsettings.local.json
+
+# Aspire specific
+.dcproj.user
+dcproj.user
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.cache
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+.directory
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# JetBrains
+*.iws
+*.ipr
+*.iml
+
+# Aspire artifacts and cache
+aspire-dashboard-config.json
