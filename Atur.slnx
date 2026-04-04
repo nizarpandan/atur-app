@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/services/">
+    <Project Path="src/services/QuestionService/QuestionService.csproj" />
+  </Folder>
+  <Project Path="src/Atur.AppHost/Atur.AppHost.csproj" />
+  <Project Path="src/Atur.ServiceDefaults/Atur.ServiceDefaults.csproj" />
+</Solution>

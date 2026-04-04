@@ -1,0 +1,10 @@
+{
+  "configurations": [
+    {
+      "type": "aspire",
+      "request": "launch",
+      "name": "C#: aspire Debug",
+      "program": "${workspaceFolder}/src/Atur.AppHost/Atur.AppHost.csproj",
+    }
+  ]
+}

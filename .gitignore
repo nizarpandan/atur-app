@@ -16,15 +16,15 @@ obj/
 *.user
 *.userprefs
 *.VC.db
-.vscode/launch.json
-.vscode/settings.json
+# .vscode/launch.json
+# .vscode/settings.json
 
 # Rider
 .idea/
 *.sln.iml
 
 # Visual Studio Code
-.vscode/
+# .vscode/
 
 # User-specific files
 *.suo
